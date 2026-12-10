@@ -1,6 +1,6 @@
-# Smart tabs for Neovim
+# vimwok-smart-tabs
 
-File and buffer navigation across tabs and splits, with a tabline and protection for unsaved buffers. The package requires `nvim-editor-core` on the runtime path. Call `require("nvim_smart_tabs").setup()` for the tabline and commands. Profiles can configure behavior with `configure(opts)` before setup and use recommended keys from `nvim_smart_tabs.actions`.
+File and buffer navigation across tabs and splits, with a tabline and protection for unsaved buffers. The package requires `vimwok-editor-core` on the runtime path. Call `require("nvim_smart_tabs").setup()` for the tabline and commands. Profiles can configure behavior with `configure(opts)` before setup and use recommended keys from `nvim_smart_tabs.actions`.
 
 <!-- package-keys -->
 ## Developer profile shortcuts
